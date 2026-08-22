@@ -4,6 +4,12 @@
     <title>test2</title>
     <link>https://botadrien.github.io/test2/</link>
     <description>test2</description>
-
+    <item>
+      <title>Tewst</title>
+      <link>https://botadrien.github.io/test2/blog/tewst/</link>
+      <guid>https://botadrien.github.io/test2/blog/tewst/</guid>
+      <pubDate>Sat, 22 Aug 2026 00:00:00 GMT</pubDate>
+      <description>suuuper</description>
+    </item>
   </channel>
 </rss>
